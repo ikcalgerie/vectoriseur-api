@@ -1,0 +1,13 @@
+{
+  "name": "vectoriseur-api",
+  "version": "1.0.0",
+  "description": "API de vectorisation VTracer pour GreenLight",
+  "type": "module",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "@neplex/vectorizer": "^0.1.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

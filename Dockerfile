@@ -1,0 +1,9 @@
+# Image Debian (glibc) — compatible avec le binaire natif de @neplex/vectorizer
+FROM node:20-slim
+WORKDIR /app
+COPY package*.json ./
+RUN npm install --omit=dev
+COPY server.js ./
+ENV PORT=8080
+EXPOSE 8080
+CMD ["node", "server.js"]
